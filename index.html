@@ -4,12 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ali Habibullah | Research Engineer</title>
+    <meta name="description"
+        content="Ali Habibullah — Research Engineer at KAUST. Generative AI, Vision-Language Models, and large-scale technical education.">
+    <title>Ali Habibullah — Research Engineer</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;700;900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
 </head>
 
@@ -28,331 +30,374 @@
             </div>
 
             <ul class="nav-menu">
-                <li><a href="#about" class="nav-link">01. About</a></li>
-                <li><a href="#skills" class="nav-link">02. Stack</a></li>
-                <li><a href="#publications" class="nav-link highlight-link">03. Research</a></li>
-                <li><a href="#experience" class="nav-link">04. Work</a></li>
-                <li><a href="#projects" class="nav-link">05. Projects</a></li>
+                <li><a href="#about" class="nav-link"><span class="num">01 /</span> About</a></li>
+                <li><a href="#skills" class="nav-link"><span class="num">02 /</span> Skills</a></li>
+                <li><a href="#work" class="nav-link"><span class="num">03 /</span> Publications</a></li>
+                <li><a href="#experience" class="nav-link"><span class="num">04 /</span> Experience</a></li>
                 <li><a href="#contact" class="nav-link btn-nav">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <main>
+        <!-- ============ HERO ============ -->
         <header id="hero" class="hero">
             <div class="container hero-content">
-                <div class="hero-text-wrapper fade-in-up">
-                    <p class="hero-subtitle">print(<span class="text-red">"Hello World"</span>)</p>
-                    <h1 class="hero-title"><span class="text-red type-effect">Ali Habibullah</span>
-                    </h1>
+                <div class="fade-in-up">
+                    <div class="hero-tag">Currently @ KAUST</div>
+                    <h1 class="hero-title">Ali Habibullah</h1>
+                    <p class="hero-role">Research Engineer &middot;  AI </p>
                     <p class="hero-desc">
-                        Research Engineer at <strong>KAUST</strong>. <br>
-                        I bridge the gap between Generative AI theory and scalable software reality.
+                        I work on AI research at King Abdullah University of Science and
+                        Technology (KAUST), and serve as academic lead for the KAUST Academy AI Specialization
+                        Program &mdash; a national initiative that has received over 15,000 applications a year.
                     </p>
                     <div class="hero-btns">
-                        <a href="#publications" class="btn btn-primary">View Latest Paper</a>
+                        <a href="#work" class="btn btn-primary">View Publications</a>
                         <a href="ALI CV.pdf" class="btn btn-outline">Download CV</a>
                     </div>
                 </div>
             </div>
             <div class="scroll-indicator">
-                <div class="mouse">
-                    <div class="wheel"></div>
-                </div>
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
             </div>
         </header>
 
+        <!-- ============ ABOUT ============ -->
         <section id="about" class="section">
-            <div class="container about-grid">
-                <div class="about-img-wrapper reveal">
-                    <img src="https://i.imgur.com/rvWIij7.jpg" alt="Ali Habibullah" class="about-img">
-                    <div class="img-overlay"></div>
-                </div>
-                <div class="about-text reveal delay-1">
-                    <h2 class="section-title">About <span class="text-red">Me</span></h2>
-                    <p>
-                        Currently, I lead national-scale technical teaching programs and I also do deep learning
-                        research at KAUST.
-                        Whether it's fine-tuning LLMs for Arabic dialects or architecting country-wide smart city
-                        solutions,
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">01 /</span>
+                    About
+                    <span class="rule"></span>
+                </h2>
+                <div class="about-content">
+                    <p class="reveal">
+                        I'm a Research Engineer at KAUST focused on <strong>generative AI</strong> and
+                        <strong>vision-language models</strong>. My current research explores training-free
+                        frameworks for zero-shot reasoning, with recent work on list-wise video retrieval
+                        published as <em>Vote-in-Context (ViC)</em>.
                     </p>
-                    <div class="stats-row">
-                        <div class="stat-item">
-                            <h3>4.98</h3>
-                            <p>GPA</p>
+                    <p class="reveal delay-1">
+                        Alongside research, I serve as academic lead for the KAUST Academy AI Specialization
+                        Program, which has received over 
+                        15,000 applications a year   and delivered training across six
+                        major Saudi universities. My background spans deep learning research, full-stack
+                        engineering, and large-scale technical teaching.
+                    </p>
+
+                    <div class="about-facts reveal delay-2">
+                        <div class="fact">
+                            <div><span class="fact-value">4.98</span><span class="fact-unit">/5</span></div>
+                            <div class="fact-label">Cumulative GPA</div>
                         </div>
-                        <div class="stat-item">
-                            <h3>400+</h3>
-                            <p>Students Mentored</p>
+                        <div class="fact">
+                            <div><span class="fact-value">1,000+</span></div>
+                            <div class="fact-label">Students Taught</div>
+                        </div>
+                        <div class="fact">
+                            <div><span class="fact-value">6</span></div>
+                            <div class="fact-label">Saudi Universities</div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section id="skills" class="section bg-darker">
+
+        <!-- ============ SKILLS ============ -->
+        <section id="skills" class="section bg-alt">
             <div class="container">
-                <h2 class="section-title reveal">Tech <span class="text-red">Stack</span></h2>
+                <h2 class="section-title reveal">
+                    <span class="section-num">02 /</span>
+                    Technical Skills
+                    <span class="rule"></span>
+                </h2>
                 <div class="skills-grid">
 
-                    <div class="skill-card reveal">
-                        <div class="img-box">
-                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"
-                                alt="Python">
+                    <div class="skill-group reveal">
+                        <div class="skill-group-label">Languages</div>
+                        <div class="skill-chips">
+                            <span>Python</span>
+                            <span>SQL</span>
+                            <span>C#</span>
                         </div>
-                        <h3>Python</h3>
                     </div>
 
-                    <div class="skill-card reveal delay-1">
-                        <div class="img-box">
-                            <img src="https://raw.githubusercontent.com/pytorch/pytorch/main/docs/source/_static/img/pytorch-logo-dark.svg"
-                                alt="PyTorch" class="logo-pytorch">
+                    <div class="skill-group reveal delay-1">
+                        <div class="skill-group-label">AI &amp; Machine Learning</div>
+                        <div class="skill-chips">
+                            <span>PyTorch</span>
+                            <span>Scikit-learn</span>
+                            <span>Pandas</span>
+                            <span>NumPy</span>
+                            <span>Matplotlib</span>
                         </div>
-                        <h3>PyTorch</h3>
                     </div>
 
-                    <div class="skill-card reveal delay-2">
-                        <div class="img-box">
-                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Tensorflow_logo.svg"
-                                alt="Tensorflow">
+                    <div class="skill-group reveal">
+                        <div class="skill-group-label">Web &amp; Frameworks</div>
+                        <div class="skill-chips">
+                            <span>Django</span>
+                            <span>Laravel</span>
+                            <span>Angular</span>
                         </div>
-                        <h3>Tensorflow</h3>
                     </div>
 
-                    <div class="skill-card reveal delay-3">
-                        <div class="img-box">
-                            <img src="https://static.djangoproject.com/img/logos/django-logo-positive.svg" alt="Django"
-                                class="logo-django">
+                    <div class="skill-group reveal delay-1">
+                        <div class="skill-group-label">Cloud, Data &amp; Tools</div>
+                        <div class="skill-chips">
+                            <span>Azure</span>
+                            <span>Power BI</span>
+                            <span>Git</span>
                         </div>
-                        <h3>Django</h3>
                     </div>
 
-                    <div class="skill-card reveal">
-                        <div class="img-box">
-                            <img src="https://www.svgrepo.com/show/303251/mysql-logo.svg" alt="MySQL"
-                                class="logo-mysql">
+                    <div class="skill-group reveal">
+                        <div class="skill-group-label">Research Focus</div>
+                        <div class="skill-chips">
+                            <span>Vision-Language Models</span>
+                            <span>Generative AI</span>
+                            <span>Computer Vision</span>
+                            <span>NLP</span>
+                            <span>Reinforcement Learning</span>
                         </div>
-                        <h3>MySQL</h3>
                     </div>
 
-                    <div class="skill-card reveal delay-1">
-                        <div class="img-box">
-                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Git_icon.svg" alt="Git">
+                    <div class="skill-group reveal delay-1">
+                        <div class="skill-group-label">Strategic</div>
+                        <div class="skill-chips">
+                            <span>Technical Training</span>
+                            <span>KPI Development</span>
+                            <span>Executive Reporting</span>
+                            <span>Analytics Automation</span>
                         </div>
-                        <h3>Git</h3>
-                    </div>
-
-                    <div class="skill-card reveal delay-2">
-                        <div class="img-box">
-                            <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Laravel.svg" alt="Laravel">
-                        </div>
-                        <h3>Laravel</h3>
-                    </div>
-
-                    <div class="skill-card reveal delay-3">
-                        <div class="img-box">
-                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Unity_2021.svg" alt="Unity"
-                                class="logo-unity">
-                        </div>
-                        <h3>Unity</h3>
                     </div>
 
                 </div>
             </div>
         </section>
 
-        <section id="publications" class="section">
+        <!-- ============ PUBLICATIONS & PROJECTS ============ -->
+        <section id="work" class="section">
             <div class="container">
-                <h2 class="section-title reveal">Featured <span class="text-red">Research</span></h2>
+                <h2 class="section-title reveal">
+                    <span class="section-num">03 /</span>
+                    Publications &amp; Projects
+                    <span class="rule"></span>
+                </h2>
 
-                <div class="paper-card reveal tilt-card">
-                    <div class="paper-glow"></div>
-                    <div class="paper-content">
-                        <div class="paper-header">
-                            <span class="badge pulsing-badge">New Publication</span>
-                            <span class="paper-date">Nov 2025</span>
+                <div class="work-stack">
+
+                    <!-- Vote-in-Context -->
+                    <article class="work-card featured reveal">
+                        <div class="work-header">
+                            <span class="work-label">Recent Publication</span>
+                            <span class="work-date">November 2025</span>
                         </div>
-                        <h3 class="paper-title">Vote-in-Context: Turning VLMs into Zero-Shot Rank Fusers</h3>
-                        <p class="authors">Mohamed Eltahir, <strong>Ali Habibullah</strong>, Lama Ayash, Tanveer
-                            Hussain, Naeemullah Khan</p>
+                        <h3 class="work-title">Vote-in-Context: Turning VLMs into Zero-Shot Rank Fusers</h3>
+                        <p class="work-subtitle">
+                            Mohamed Eltahir, <strong>Ali Habibullah</strong>, Lama Ayash,
+                            Tanveer Hussain, Naeemullah Khan
+                        </p>
 
-                        <div class="paper-metrics">
-                            <div class="metric">
+                        <div class="work-metrics">
+                            <div class="work-metric">
                                 <span class="metric-value">87.1%</span>
-                                <span class="metric-label">Recall@1 (MSR-VTT)</span>
+                                <span class="metric-label">Recall@1 &mdash; MSR-VTT</span>
                             </div>
-                            <div class="metric">
-                                <span class="metric-value">+40%</span>
-                                <span class="metric-label">Gain vs Baselines</span>
-                            </div>
-                            <div class="metric">
+                            <div class="work-metric">
                                 <span class="metric-value">SOTA</span>
                                 <span class="metric-label">Zero-Shot Retrieval</span>
                             </div>
+                            <div class="work-metric">
+                                <span class="metric-value">Training-Free</span>
+                                <span class="metric-label">VLM Framework</span>
+                            </div>
                         </div>
 
-                        <p class="abstract">
-                            We introduce <strong>Vote-in-Context (ViC)</strong>, a generalized, training-free framework
-                            that re-thinks list-wise reranking and fusion as a zero-shot reasoning task for a
-                            Vision-Language Model (VLM).
+                        <p class="work-desc">
+                            We introduce <strong>Vote-in-Context (ViC)</strong>, a training-free framework that
+                            reframes list-wise reranking and multi-modal rank fusion as a zero-shot reasoning task
+                            for Vision-Language Models. Paired with our <strong>S-Grid serialization</strong> for
+                            list-wise video reasoning, ViC achieves state-of-the-art zero-shot retrieval performance
+                            on MSR-VTT and VATEX.
                         </p>
 
-                        <div class="paper-actions">
-                            <a href="https://arxiv.org/abs/2511.01617" target="_blank" class="btn btn-primary">
+                        <div class="work-actions">
+                            <a href="https://arxiv.org/abs/2511.01617" target="_blank" rel="noopener"
+                                class="btn btn-primary">
                                 <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24">
                                     <path
                                         d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
                                 </svg>
                                 Read Paper
                             </a>
-                            <a href="https://github.com/mohammad2012191/ViC" target="_blank" class="btn btn-outline">
+                            <a href="https://github.com/mohammad2012191/ViC" target="_blank" rel="noopener"
+                                class="btn btn-outline">
                                 <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24">
                                     <path
                                         d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.43 9.8 8.21 11.38.6.11.82-.26.82-.57v-2.16c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.74.08-.74 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.98 0-1.32.47-2.4 1.24-3.25-.12-.31-.54-1.54.12-3.21 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.67.24 2.9.12 3.21.77.85 1.23 1.93 1.23 3.25 0 4.65-2.8 5.68-5.48 5.98.43.37.82 1.1.82 2.22v3.29c0 .31.22.69.82.57C20.57 21.8 24 17.31 24 12c0-6.63-5.37-12-12-12z" />
                                 </svg>
-                                GitHub
+                                Source Code
                             </a>
                         </div>
-                    </div>
+                    </article>
+
+                    <!-- KAUST Academy -->
+                    <article class="work-card reveal delay-1">
+                        <div class="work-header">
+                            <span class="work-label">Education Program</span>
+                            <span class="work-date">2024 &mdash; 2026 Cohorts</span>
+                        </div>
+                        <h3 class="work-title">KAUST Academy &mdash; AI Specialization Program</h3>
+                        <p class="work-subtitle">
+                            <strong>Academic Lead</strong> &middot; KAUST Academy
+                        </p>
+
+                        <div class="work-metrics">
+                            <div class="work-metric">
+                                <span class="metric-value">30,000+</span>
+                                <span class="metric-label">Total Applications</span>
+                            </div>
+                            <div class="work-metric">
+                                <span class="metric-value">1,000+</span>
+                                <span class="metric-label">Students Trained</span>
+                            </div>
+                            <div class="work-metric">
+                                <span class="metric-value">6</span>
+                                <span class="metric-label">Partner Universities</span>
+                            </div>
+                        </div>
+
+                        <p class="work-desc">
+                            Co-designed and delivered an intensive <strong>8-week AI specialization program</strong>
+                            at KAUST, covering foundational and advanced topics across Computer Vision, Generative
+                            AI, Reinforcement Learning, and Natural Language Processing. The program is delivered
+                            in partnership with all major Saudi universities, with top students selected for global
+                            summer internships at leading research institutions.
+                        </p>
+
+                        <div class="work-tags">
+                            <span>KAUST</span>
+                            <span>KAU</span>
+                            <span>UJ</span>
+                            <span>UQU</span>
+                            <span>PNU</span>
+                            <span>KFUPM</span>
+                            <span>TU</span>
+                            <span>UPM</span>
+                            <span>QU</span>
+                        </div>
+                    </article>
+
                 </div>
             </div>
         </section>
 
-        <section id="experience" class="section bg-darker">
+        <!-- ============ EXPERIENCE & EDUCATION ============ -->
+        <section id="experience" class="section bg-alt">
             <div class="container">
-                <h2 class="section-title reveal">Experience <span class="text-red">History</span></h2>
+                <h2 class="section-title reveal">
+                    <span class="section-num">04 /</span>
+                    Experience &amp; Education
+                    <span class="rule"></span>
+                </h2>
+
                 <div class="timeline">
 
                     <div class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">Jun 2024 – Present</div>
-                        <div class="timeline-content">
-                            <h3>Research Engineer</h3>
-                            <h4>KAUST | Thuwal, KSA</h4>
-                            <p>Leading high-impact research and training programs.</p>
-                            <ul>
-                                <li>Supervised 400+ students in CV, GenAI, RL, and NLP.</li>
-                                <li>Managed KAUST Academy AI Program (30,000+ applicants).</li>
-                            </ul>
-                        </div>
+                        <div class="timeline-date">November 2023 &mdash; Present</div>
+                        <h3 class="timeline-role">Research Engineer</h3>
+                        <p class="timeline-org">
+                            King Abdullah University of Science and Technology (KAUST) &middot; Thuwal, KSA
+                        </p>
+                        <ul class="timeline-bullets">
+                            <li>Academic lead for the KAUST Academy AI Specialization Program; 30,000+ applications
+                                across the 2025 and 2026 batches, with top students placed in global summer
+                                internships.</li>
+                            <li>Instructed 1,000+ students in machine learning and deep learning fundamentals using
+                                PyTorch, across six Saudi universities (KAUST, KAU, UJ, UQU, PNU, KFUPM).</li>
+                            <li>Supervised 300+ students through an intensive summer training program in Computer
+                                Vision, Generative AI, Reinforcement Learning, and NLP.</li>
+                            <li>Teaching Assistant for <em>Deep Generative Modeling</em>, <em>NLP Applications</em>,
+                                and <em>Master's Directed Research</em>.</li>
+                        </ul>
                     </div>
 
                     <div class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">Jun 2023 – Jun 2024</div>
-                        <div class="timeline-content">
-                            <h3>Software Developer</h3>
-                            <h4>Lyrae Digital | Jeddah, KSA</h4>
-                            <p>Full-stack development and product management.</p>
-                            <ul>
-                                <li>Scaled JIRA operations, increasing efficiency by 35%.</li>
-                                <li>Core developer for GA_Universe Low-code platform.</li>
-                            </ul>
-                        </div>
+                        <div class="timeline-date">June 2023 &mdash; June 2024</div>
+                        <h3 class="timeline-role">Software Developer</h3>
+                        <p class="timeline-org">Lyrae Digital &middot; Jeddah, KSA</p>
+                        <ul class="timeline-bullets">
+                            <li>Product managed <em>GA_Universe</em>, a local low-code / no-code platform.</li>
+                            <li>Oversaw the JIRA ticketing system and conducted Quality Assurance across submissions.
+                            </li>
+                            <li>Managed the open-source Docusaurus documentation website.</li>
+                        </ul>
                     </div>
 
                     <div class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">Jan 2024 – Mar 2024</div>
-                        <div class="timeline-content">
-                            <h3>Teaching Assistant</h3>
-                            <h4>KAUST | Hybrid</h4>
-                            <ul>
-                                <li>Head TA for AI track, instructing 500+ students in Deep Learning (PyTorch).</li>
-                            </ul>
-                        </div>
+                        <span class="edu-badge">Education</span>
+                        <div class="timeline-date">June 2023 &mdash; August 2023</div>
+                        <h3 class="timeline-role">AI Summer School</h3>
+                        <p class="timeline-org">
+                            King Abdullah University of Science and Technology (KAUST)
+                        </p>
+                        <ul class="timeline-bullets">
+                            <li>Selected from over 10,000 applicants for a fully-sponsored intensive program in
+                                Natural Language Processing, Computer Vision, and Reinforcement Learning.</li>
+                        </ul>
                     </div>
 
                     <div class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">Jun 2022 – Oct 2022 </div>
-                        <div class="timeline-content">
-                            <h3>Intern</h3>
-                            <h4>KAU HPC Center</h4>
-                            <ul>
-                                <li>Led the AZIZ account request feature development, integrating email alerts,
-                                    attachment processing, and tracking request history.
-                                </li>
-                                <li>Resolved critical issues in the admin dashboard and other sections.</li>
-                            </ul>
-                        </div>
+                        <div class="timeline-date">June 2022 &mdash; October 2022</div>
+                        <h3 class="timeline-role">Intern</h3>
+                        <p class="timeline-org">KAU HPC Center &middot; Jeddah, KSA</p>
+                        <ul class="timeline-bullets">
+                            <li>Led development of the AZIZ account request feature, including email alerts,
+                                attachment processing, and request history tracking.</li>
+                            <li>Built user interfaces and backend logic with Laravel, Tailwind CSS, and React.</li>
+                            <li>Managed a team of 8 fellow interns and maintained version control on GitHub.</li>
+                        </ul>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <span class="edu-badge">Education</span>
+                        <div class="timeline-date">February 2019 &mdash; February 2023</div>
+                        <h3 class="timeline-role">B.Sc. in Computer Science</h3>
+                        <p class="timeline-org">King Abdulaziz University &middot; Jeddah, KSA</p>
+                        <ul class="timeline-bullets">
+                            <li>Graduated with a cumulative GPA of <em>4.98 / 5.00</em>.</li>
+                        </ul>
                     </div>
 
                 </div>
             </div>
         </section>
 
-        <section id="projects" class="section">
+        <!-- ============ CONTACT ============ -->
+        <section id="contact" class="section">
             <div class="container">
-                <h2 class="section-title reveal">Selected <span class="text-red">Work</span></h2>
-                <div class="projects-grid">
-
-                    <div class="project-card reveal">
-                        <div class="project-img"
-                            style="background-image: url('https://img.itch.zone/aW1nLzEwOTUwMjgwLnBuZw==/original/s36X6T.png')">
-                            <div class="project-overlay">
-                                <a href="https://allia1999.itch.io/royal-defenders" target="_blank"
-                                    class="icon-link">🎮</a>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <div class="tags"><span>Unity</span><span>C#</span><span>AI</span></div>
-                            <h3>Royal Defenders</h3>
-                            <p>Real-time evaluation of BFS, UCS, and A* pathfinding algorithms in a 3D tower defense
-                                environment.</p>
-                        </div>
-                    </div>
-
-                    <div class="project-card reveal delay-1">
-                        <div class="project-img" style="background-image: url('https://i.imgur.com/DN5hw9B.png')">
-                            <div class="project-overlay">
-                                <a href="https://github.com/ALLIA12/EN-AR-Translator" target="_blank"
-                                    class="icon-link">🔗</a>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <div class="tags"><span>Transformer</span><span>TensorFlow</span><span>NLP</span></div>
-                            <h3>EN-AR Translator</h3>
-                            <p>Neural Machine Translation model trained on CCMatrix dataset using Transformer
-                                architecture.</p>
-                        </div>
-                    </div>
-
-                    <div class="project-card reveal delay-2">
-                        <div class="project-img" style="background-image: url('https://i.imgur.com/kwCvc4G.png')">
-                            <div class="project-overlay">
-                                <a href="https://github.com/ALLIA12/Review-IT" target="_blank" class="icon-link">🔗</a>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <div class="tags"><span>Laravel</span><span>MySQL</span><span>Web</span></div>
-                            <h3>Review IT</h3>
-                            <p>Interactive media review platform featuring user ratings, trailer integration, and social
-                                features.</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section text-center">
-            <div class="container">
-                <div class="reveal">
-                    <h2 class="section-title">Initialize <span class="text-red">Handshake</span></h2>
-                    <p class="contact-lead">I am currently open to research collaborations and senior engineering roles.
+                <div class="contact-block reveal">
+                    <h2 class="section-title centered">
+                        <span class="section-num">05 /</span>
+                        Get in Touch
+                    </h2>
+                    <p class="contact-lead">
+                        I'm currently open to research collaborations and engineering opportunities.
+                        Feel free to reach out via email or any of the channels below.
                     </p>
 
-                    <div class="contact-actions">
-                        <a href="mailto:ali.habibullah@kaust.edu.sa" class="btn btn-primary large-btn">Email Work</a>
-                        <a href="mailto:allia12@proton.me" class="btn btn-outline large-btn">Email Personal</a>
+                    <div class="contact-buttons">
+                        <a href="mailto:ali.habibullah@kaust.edu.sa" class="btn btn-primary">Work Email</a>
+                        <a href="mailto:allia12@proton.me" class="btn btn-outline">Personal Email</a>
                     </div>
 
-                    <div class="social-links">
-                        <a href="https://github.com/ALLIA12" target="_blank">GITHUB</a>
-                        <span class="separator">/</span>
-                        <a href="https://www.linkedin.com/in/ali-habibullah/" target="_blank">LINKEDIN</a>
-                        <span class="separator">/</span>
-                        <a href="https://x.com/Rostrek3" target="_blank">TWITTER</a>
+                    <div class="socials">
+                        <a href="https://github.com/ALLIA12" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://www.linkedin.com/in/ali-habibullah/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://x.com/Rostrek3" target="_blank" rel="noopener">Twitter</a>
                     </div>
                 </div>
             </div>
@@ -360,9 +405,9 @@
     </main>
 
     <footer>
-        <div class="container">
-            <p class="footer-text">&copy; 2025 Ali Habibullah. System Status: <span class="status-indicator"></span>
-                Online.</p>
+        <div class="container footer-row">
+            <span>&copy; 2026 Ali Habibullah</span>
+            <span class="footer-muted">Built &amp; maintained in Jeddah, KSA</span>
         </div>
     </footer>
 
